@@ -1,13 +1,13 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=28&duration=3000&pause=500&color=00E5FF&center=true&vCenter=true&width=900&lines=Tanmay+Manoj+Bhole;Aspiring+Data+Scientist+%7C+Data+Analyst;Python+%7C+SQL+%7C+Power+BI+%7C+PostgreSQL;Transforming+Data+Into+Business+Insights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=28&duration=3000&pause=500&color=00E5FF&center=true&vCenter=true&width=900&lines=Sainath+Udaybhan+Birajdar;Aspiring+Data+Scientist+%7C+Data+Analyst;Python+%7C+SQL+%7C+Power+BI+%7C+PostgreSQL;Transforming+Data+Into+Business+Insights" />
 </p>
 
 ---
 
 <!-- Social Badges -->
 <p align="center">
-  <a href="mailto:tanmaybhole001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail" /></a>
+  <a href="mailto:sainathbirajdar091@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail" /></a>
   <a href="https://www.linkedin.com/in/tanmaybhole001/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" /></a>
   <a href="https://github.com/Tanmay1113"><img src="https://img.shields.io/badge/GitHub-Profile-000?style=for-the-badge&logo=github" /></a>
 </p>
